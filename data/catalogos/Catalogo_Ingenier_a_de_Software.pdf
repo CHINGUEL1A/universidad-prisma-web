@@ -1,0 +1,323 @@
+%PDF-1.4
+%PRISMA
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3650 >>
+stream
+0.08 0.16 0.34 rg 0 710 612 82 re f
+0.20 0.78 0.72 rg 48 710 8 82 re f
+BT /F1 19 Tf 1 1 1 rg 68 760 Td (UNIVERSIDAD PRISMA) Tj ET
+BT /F1 13 Tf 0.82 0.90 1 rg 68 738 Td (CATALOGO ACADEMICO - Ingeniería de Software) Tj ET
+0.20 0.78 0.72 rg
+500 746 48 28 re f
+1 1 1 RG 2 w 504 742 m 544 742 l S
+BT /F1 10 Tf 0.12 0.16 0.23 rg 48 690 Td 14 TL
+0.12 0.16 0.23 rg /F1 10 Tf
+(UNIVERSIDAD PRISMA) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(CATALOGO ACADEMICO - Ingenieria de Software) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(Plan referencial organizado por ciclo; confirma la malla oficial con tu universidad.) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 1) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Interpretacion de textos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Desarrollo del talento \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Principios de seguridad \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Fundamentos de la sostenibilidad ambiental \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Introduccion a la ingenieria de software \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 2) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Matematica discreta y geometria analitica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Gestion empresarial \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Pensamiento numerico \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Especificacion y analisis de requerimientos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Introduccion a la ingenieria de software) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Lenguajes de programacion \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 3) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Comunicacion efectiva \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Interpretacion de textos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Programacion web \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Lenguajes de programacion) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Estructuras de datos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Lenguajes de programacion) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Calculo \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Pensamiento numerico) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Base de datos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Lenguajes de programacion) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 4) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Probabilidad y estadistica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Analisis de datos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Base de datos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Soluciones de inteligencia de negocios \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Base de datos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Calculo diferencial \(3 creditos\)) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3846 >>
+stream
+0.08 0.16 0.34 rg 0 710 612 82 re f
+0.20 0.78 0.72 rg 48 710 8 82 re f
+BT /F1 19 Tf 1 1 1 rg 68 760 Td (UNIVERSIDAD PRISMA) Tj ET
+BT /F1 13 Tf 0.82 0.90 1 rg 68 738 Td (CATALOGO ACADEMICO - Ingeniería de Software) Tj ET
+0.20 0.78 0.72 rg
+500 746 48 28 re f
+1 1 1 RG 2 w 504 742 m 544 742 l S
+BT /F1 10 Tf 0.12 0.16 0.23 rg 48 690 Td 14 TL
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Ingenieria de software \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Especificacion y analisis de requerimientos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 5) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Metodologia de la investigacion \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Arquitectura del computador \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Metodologias agiles \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ingenieria de software) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Analisis de algoritmos y estrategias de programacion \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Estructuras de datos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Calculo integral \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo diferencial) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 6) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Formulacion de proyectos interdisciplinarios \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Fisica 2 \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo integral) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Matematicas avanzadas para ingenieros \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo integral) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Diseno y arquitectura de software \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Metodologias agiles) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Ingenieria de rendimiento de software \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Metodologias agiles) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 7) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Desarrollo web full stack \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Programacion web) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Desarrollo basado en plataformas \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Diseno y arquitectura de software) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Estadistica aplicada \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Probabilidad y estadistica) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Optimizacion y toma de decisiones en sistemas \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Analisis de datos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Fundamentos de infraestructuras de redes \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Arquitectura del computador) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 8) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- DevOps \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Desarrollo web full stack) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Diseno y gestion avanzada de redes de datos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Fundamentos de infraestructuras de redes) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Sistemas inteligentes y machine learning \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Analisis de datos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Construccion de software y experiencia UX \(3 creditos\)) Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2493 >>
+stream
+0.08 0.16 0.34 rg 0 710 612 82 re f
+0.20 0.78 0.72 rg 48 710 8 82 re f
+BT /F1 19 Tf 1 1 1 rg 68 760 Td (UNIVERSIDAD PRISMA) Tj ET
+BT /F1 13 Tf 0.82 0.90 1 rg 68 738 Td (CATALOGO ACADEMICO - Ingeniería de Software) Tj ET
+0.20 0.78 0.72 rg
+500 746 48 28 re f
+1 1 1 RG 2 w 504 742 m 544 742 l S
+BT /F1 10 Tf 0.12 0.16 0.23 rg 48 690 Td 14 TL
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Diseno y arquitectura de software) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Investigacion en ingenieria \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Metodologia de la investigacion) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 9) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Calidad y pruebas integradas en el desarrollo de software \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Construccion de software y experiencia UX) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Gestion de proyectos de software \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Gestion empresarial) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Infraestructura y seguridad en la nube \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Diseno y gestion avanzada de redes de datos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Sistemas basados en microservicios \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: DevOps) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Mantenimiento y evolucion del software \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Construccion de software y experiencia UX) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 10) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Ciberseguridad \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Infraestructura y seguridad en la nube) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Trabajo de investigacion \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Investigacion en ingenieria) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Proyecto integrador de software \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Gestion de proyectos de software) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Integracion de competencias especificas de ingenieria de software \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Etica y ciudadania global \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000017 00000 n 
+0000000066 00000 n 
+0000000136 00000 n 
+0000000338 00000 n 
+0000004040 00000 n 
+0000004242 00000 n 
+0000008140 00000 n 
+0000008342 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+10887
+%%EOF

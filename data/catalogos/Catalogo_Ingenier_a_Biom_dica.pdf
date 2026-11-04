@@ -1,0 +1,323 @@
+%PDF-1.4
+%PRISMA
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3430 >>
+stream
+0.08 0.16 0.34 rg 0 710 612 82 re f
+0.20 0.78 0.72 rg 48 710 8 82 re f
+BT /F1 19 Tf 1 1 1 rg 68 760 Td (UNIVERSIDAD PRISMA) Tj ET
+BT /F1 13 Tf 0.82 0.90 1 rg 68 738 Td (CATALOGO ACADEMICO - Ingeniería Biomédica) Tj ET
+0.20 0.78 0.72 rg
+516 740 16 40 re f
+504 752 40 16 re f
+BT /F1 10 Tf 0.12 0.16 0.23 rg 48 690 Td 14 TL
+0.12 0.16 0.23 rg /F1 10 Tf
+(UNIVERSIDAD PRISMA) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(CATALOGO ACADEMICO - Ingenieria Biomedica) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(Plan referencial organizado por ciclo; confirma la malla oficial con tu universidad.) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 1) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Interpretacion de Textos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Desarrollo del Talento \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Quimica General \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Introduccion a la Ingenieria Biomedica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Pensamiento Numerico \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 2) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Bioquimica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Quimica General) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Expresion Grafica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Habilidades Digitales \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Calculo \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Pensamiento Numerico) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Biologia \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 3) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Comunicacion Efectiva \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Interpretacion de Textos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Software CAD \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Expresion Grafica) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Anatomia Humana para Ingenieros \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Biologia) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Calculo Diferencial \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Fisica 1 \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 4) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Probabilidad y Estadistica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo Diferencial) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Electronica Digital \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Fisica 1) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Estatica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Fisica 1) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Calculo Integral \(3 creditos\)) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3847 >>
+stream
+0.08 0.16 0.34 rg 0 710 612 82 re f
+0.20 0.78 0.72 rg 48 710 8 82 re f
+BT /F1 19 Tf 1 1 1 rg 68 760 Td (UNIVERSIDAD PRISMA) Tj ET
+BT /F1 13 Tf 0.82 0.90 1 rg 68 738 Td (CATALOGO ACADEMICO - Ingeniería Biomédica) Tj ET
+0.20 0.78 0.72 rg
+516 740 16 40 re f
+504 752 40 16 re f
+BT /F1 10 Tf 0.12 0.16 0.23 rg 48 690 Td 14 TL
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo Diferencial) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Fisiologia Humana para Ingenieros \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Anatomia Humana para Ingenieros) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 5) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Circuitos y Sistemas Digitales \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Electronica Digital) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Programacion para Ingenieros \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Habilidades Digitales) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Estadistica Aplicada \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Probabilidad y Estadistica) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Matematicas Avanzadas para Ingenieros \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo Integral) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Metodologia de la Investigacion \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 6) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Resistencia de Materiales \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Estatica) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Calculo Multivariable \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Matematicas Avanzadas para Ingenieros) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Ciencia de Materiales Biomedicos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Quimica General) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Sistemas Electronicos y Digitales \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Circuitos y Sistemas Digitales) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Introduccion a la Gestion Hospitalaria \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 7) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Diseno de Sistemas Electronicos Biomedicos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Sistemas Electronicos y Digitales) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Fundamentos de Sistemas Dinamicos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Calculo Multivariable) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Introduccion a Bioinstrumentacion \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Sistemas Electronicos y Digitales) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Biomecanica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Resistencia de Materiales) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Procesamiento de Senales \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Programacion para Ingenieros) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 8) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Instrumentacion Biomedica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Introduccion a Bioinstrumentacion) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Procesamiento de Imagenes Medicas \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Procesamiento de Senales) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Sistemas de Control \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Fundamentos de Sistemas Dinamicos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Dinamica del Cuerpo Humano \(3 creditos\)) Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2508 >>
+stream
+0.08 0.16 0.34 rg 0 710 612 82 re f
+0.20 0.78 0.72 rg 48 710 8 82 re f
+BT /F1 19 Tf 1 1 1 rg 68 760 Td (UNIVERSIDAD PRISMA) Tj ET
+BT /F1 13 Tf 0.82 0.90 1 rg 68 738 Td (CATALOGO ACADEMICO - Ingeniería Biomédica) Tj ET
+0.20 0.78 0.72 rg
+516 740 16 40 re f
+504 752 40 16 re f
+BT /F1 10 Tf 0.12 0.16 0.23 rg 48 690 Td 14 TL
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Biomecanica) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Ingenieria Clinica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Introduccion a la Gestion Hospitalaria) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 9) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Sistemas Embebidos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Instrumentacion Biomedica) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Tecnicas Avanzadas en Procesamiento de Senales Medicas \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Procesamiento de Imagenes Medicas) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Diseno de Protesis y Tecnologias de Rehabilitacion \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Dinamica del Cuerpo Humano) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Diseno de Sistemas Biomedicos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Sistemas de Control) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Desarrollo de Soluciones Biomedicas \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ingenieria Clinica) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+0.05 0.42 0.55 rg /F1 13 Tf
+(CICLO 10) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Aspectos Legales y Regulatorios en la Biomedicina \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Ninguno) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Mantenimiento Preventivo y Predictivo de Equipos Biomedicos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Diseno de Sistemas Biomedicos) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Sistemas de Control para Protesis y Dispositivos Medicos \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Diseno de Protesis y Tecnologias de Rehabilitacion) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Trabajo de Investigacion \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Metodologia de la Investigacion) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(- Proyecto Integrador Biomedica \(3 creditos\)) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+(  Prerrequisito: Desarrollo de Soluciones Biomedicas) Tj T*
+0.12 0.16 0.23 rg /F1 10 Tf
+() Tj T*
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000017 00000 n 
+0000000066 00000 n 
+0000000136 00000 n 
+0000000338 00000 n 
+0000003820 00000 n 
+0000004022 00000 n 
+0000007921 00000 n 
+0000008123 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+10683
+%%EOF

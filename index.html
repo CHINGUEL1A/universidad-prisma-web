@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123c35">
+  <meta name="description" content="Conoce las 20 carreras de Universidad Prisma y encuentra el camino para construir tu futuro. Solicita información por WhatsApp o llámanos.">
+  <title>Universidad Prisma | Elige tu futuro</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172e2a;
+      --muted: #64736e;
+      --green: #123c35;
+      --green-light: #1d594e;
+      --lime: #d7ed83;
+      --cream: #f7f7f1;
+      --white: #fff;
+      --line: #e4e9e2;
+      --shadow: 0 18px 48px rgba(23, 46, 42, .09);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--cream); }
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid #e4aa54; outline-offset: 3px; }
+
+    .shell { width: min(1160px, calc(100% - 48px)); margin: 0 auto; }
+    #carreras, #orientacion, #preguntas { scroll-margin-top: 88px; }
+    .site-header { position: sticky; z-index: 10; top: 0; border-bottom: 1px solid rgba(228,233,226,.8); background: rgba(247,247,241,.94); backdrop-filter: blur(14px); }
+    .topbar { height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 15px; font-weight: 800; letter-spacing: -.03em; }
+    .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 13px; color: var(--green); background: var(--lime); font-family: Georgia, serif; font-size: 25px; font-weight: 700; }
+    .brand small { display: block; margin-top: 2px; color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+    .nav { display: flex; align-items: center; gap: 25px; color: #43544f; font-size: 12px; font-weight: 650; }
+    .nav a:hover { color: var(--green-light); }
+    .nav-contact { padding: 11px 17px; border: 1px solid #d5ded5; border-radius: 99px; }
+
+    .hero { position: relative; overflow: hidden; min-height: 464px; display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: 32px; margin: 14px auto 0; padding: 56px 66px; border-radius: 30px; color: var(--white); background: var(--green); }
+    .hero::before, .hero::after { position: absolute; content: ""; pointer-events: none; }
+    .hero::before { width: 520px; height: 520px; top: -290px; right: 12%; border: 1px solid rgba(255,255,255,.1); border-radius: 50%; box-shadow: 0 0 0 46px rgba(255,255,255,.025), 0 0 0 92px rgba(255,255,255,.02); }
+    .hero::after { width: 360px; height: 360px; right: -135px; bottom: -240px; border-radius: 50%; background: rgba(215,237,131,.08); }
+    .hero-copy, .hero-art { position: relative; z-index: 1; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--lime); font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .eyebrow::before { width: 7px; height: 7px; border-radius: 50%; background: var(--lime); content: ""; }
+    h1 { max-width: 600px; margin: 20px 0 16px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(42px, 5.7vw, 68px); font-weight: 500; letter-spacing: -.055em; line-height: 1.02; }
+    h1 span { color: var(--lime); font-style: italic; }
+    .hero-copy > p { max-width: 480px; margin: 0; color: #d1ded7; font-size: 15px; line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 28px; }
+    .button { min-height: 47px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 0 18px; border: 1px solid transparent; border-radius: 99px; font-size: 13px; font-weight: 750; transition: transform .2s, background .2s; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { color: var(--green); background: var(--lime); }
+    .button-primary:hover { background: #e3f6a0; }
+    .button-quiet { color: var(--white); border-color: rgba(255,255,255,.26); }
+    .button-quiet:hover { background: rgba(255,255,255,.09); }
+    .hero-art { min-height: 330px; display: grid; place-items: center; }
+    .orbit { position: absolute; width: 305px; height: 305px; border: 1px solid rgba(255,255,255,.14); border-radius: 50%; transform: rotate(-22deg) scaleY(.66); }
+    .orbit::before, .orbit::after { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: var(--lime); content: ""; }
+    .orbit::before { top: 28px; left: 52px; }
+    .orbit::after { right: 26px; bottom: 65px; width: 6px; height: 6px; background: #efbd79; }
+    .study-card { width: min(285px, 90%); padding: 25px; border: 1px solid rgba(255,255,255,.2); border-radius: 22px; background: linear-gradient(145deg, rgba(255,255,255,.16), rgba(255,255,255,.055)); box-shadow: 0 24px 70px rgba(0,0,0,.2); backdrop-filter: blur(12px); transform: rotate(3deg); }
+    .study-icon { width: 49px; height: 49px; display: grid; place-items: center; border-radius: 16px; color: var(--green); background: var(--lime); font-size: 23px; }
+    .study-card p { margin: 21px 0 6px; color: #d3ded7; font-size: 12px; }
+    .study-card strong { display: block; font-family: Georgia, serif; font-size: 27px; font-weight: 500; line-height: 1.15; }
+    .study-card .rule { height: 1px; margin: 19px 0 14px; background: rgba(255,255,255,.2); }
+    .study-card small { color: #d3ded7; font-size: 11px; }
+    .floating-note { position: absolute; right: 0; bottom: 22px; display: flex; align-items: center; gap: 10px; padding: 12px 15px; border: 1px solid rgba(255,255,255,.13); border-radius: 14px; color: #e8eee8; background: #1b4b42; box-shadow: var(--shadow); font-size: 11px; }
+    .floating-note b { color: var(--lime); font-size: 17px; }
+    .hero-proof { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 25px; color: #d1ded7; font-size: 10px; }
+    .hero-proof span { display: inline-flex; align-items: center; gap: 7px; }
+    .hero-proof span::before { color: var(--lime); content: "✓"; font-size: 12px; font-weight: 800; }
+
+    .intro { display: flex; align-items: end; justify-content: space-between; gap: 24px; padding: 83px 0 28px; }
+    .section-label { margin: 0 0 10px; color: #738273; font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    h2 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(32px, 4vw, 43px); font-weight: 500; letter-spacing: -.04em; }
+    .intro-copy { max-width: 390px; margin: 0 0 3px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .section-heading { max-width: 540px; }
+    .section-heading .section-label { margin-bottom: 11px; }
+    .catalog-tools { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin: 12px 0 25px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter { min-height: 37px; padding: 0 15px; border: 1px solid #dfe5dc; border-radius: 99px; color: #54635d; background: transparent; cursor: pointer; font-size: 11px; font-weight: 700; transition: .18s; }
+    .filter:hover { border-color: #9bab97; }
+    .filter[aria-pressed="true"] { border-color: var(--green); color: var(--white); background: var(--green); }
+    .search { position: relative; width: min(270px, 100%); flex-shrink: 0; }
+    .search span { position: absolute; top: 50%; left: 14px; color: #76847d; transform: translateY(-50%); }
+    .search input { width: 100%; height: 40px; padding: 0 14px 0 39px; border: 1px solid #dfe5dc; border-radius: 99px; outline: none; color: var(--ink); background: #fff; font-size: 12px; }
+    .search input:focus { border-color: #87a495; box-shadow: 0 0 0 3px rgba(29,89,78,.1); }
+    .result-count { margin: 0 0 14px; color: #77837d; font-size: 11px; }
+    .career-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+    .career-card { min-height: 188px; display: flex; flex-direction: column; align-items: flex-start; padding: 20px; border: 1px solid var(--line); border-radius: 17px; background: var(--white); transition: transform .2s, box-shadow .2s, border-color .2s; }
+    .career-card[hidden] { display: none; }
+    .career-card:hover { border-color: #ccd9ca; box-shadow: 0 14px 32px rgba(23,46,42,.08); transform: translateY(-3px); }
+    .career-top { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .career-icon { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px; background: #f1f5e9; font-size: 17px; }
+    .career-area { color: #738273; font-size: 9px; font-weight: 750; letter-spacing: .04em; text-align: right; }
+    .career-card h3 { margin: 17px 0 9px; font-size: 14px; font-weight: 750; letter-spacing: -.02em; line-height: 1.35; }
+    .career-card p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
+    .career-link { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 17px; color: var(--green-light); font-size: 10px; font-weight: 800; }
+    .career-link:hover { color: #1d7b65; }
+    .career-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; margin-top: auto; padding-top: 17px; }
+    .career-actions .career-link { margin: 0; padding: 0; }
+    .career-actions .career-link-secondary { color: #708078; font-weight: 650; }
+    .catalog-summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: 3px 0 22px; padding: 17px 20px; border: 1px solid #e4e9dc; border-radius: 15px; background: #eef2e8; }
+    .catalog-summary strong { display: block; font-size: 12px; }
+    .catalog-summary p { margin: 4px 0 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
+    .catalog-stats { display: flex; flex: 0 0 auto; gap: 24px; }
+    .catalog-stat { color: var(--muted); font-size: 9px; line-height: 1.4; }
+    .catalog-stat b { display: block; color: var(--green); font-family: Georgia, serif; font-size: 20px; font-weight: 500; }
+    .catalog-note { margin: -12px 0 19px; color: #7a867f; font-size: 10px; }
+    .empty-state { grid-column: 1 / -1; padding: 38px; border: 1px dashed #cbd6c9; border-radius: 17px; color: var(--muted); text-align: center; }
+    .empty-state[hidden] { display: none; }
+
+    .orientation { padding: 80px 0; }
+    .orientation-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 27px; }
+    .orientation-head > p { max-width: 400px; margin: 0 0 3px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+    .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .step-card { position: relative; min-height: 212px; overflow: hidden; padding: 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--white); }
+    .step-number { color: #91a18e; font-family: Georgia, serif; font-size: 14px; }
+    .step-symbol { width: 42px; height: 42px; display: grid; place-items: center; margin: 20px 0 16px; border-radius: 14px; color: var(--green); background: #eef2e8; font-size: 18px; }
+    .step-card h3 { margin: 0 0 8px; font-size: 14px; letter-spacing: -.02em; }
+    .step-card p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
+    .step-card > a { display: inline-flex; gap: 5px; margin-top: 14px; color: var(--green-light); font-size: 10px; font-weight: 800; }
+    .step-card > a:hover { color: #1d7b65; }
+    .questions { display: grid; grid-template-columns: .8fr 1.2fr; gap: 65px; padding: 60px 0 84px; border-top: 1px solid var(--line); }
+    .questions-intro > p:last-child { max-width: 300px; margin: 14px 0 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
+    .faq-list { border-top: 1px solid var(--line); }
+    .faq-list details { border-bottom: 1px solid var(--line); }
+    .faq-list summary { position: relative; padding: 19px 30px 19px 0; cursor: pointer; font-size: 12px; font-weight: 750; list-style: none; }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after { position: absolute; top: 15px; right: 0; color: var(--green-light); content: "+"; font-size: 20px; font-weight: 400; }
+    .faq-list details[open] summary::after { content: "−"; }
+    .faq-list details > p { max-width: 540px; margin: -3px 22px 18px 0; color: var(--muted); font-size: 11px; line-height: 1.8; }
+    .faq-list details > p a { color: var(--green-light); font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
+    .help-panel { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px; margin: 76px 0; padding: 34px 40px; border-radius: 22px; background: #eaf0e3; }
+    .help-panel h2 { font-size: 30px; }
+    .help-panel p { margin: 9px 0 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .help-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+    .button-dark { color: var(--white); background: var(--green); }
+    .button-dark:hover { background: var(--green-light); }
+    .button-outline { border-color: #c9d4c6; color: var(--green); background: transparent; }
+    .footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 23px 0 30px; border-top: 1px solid var(--line); color: var(--muted); font-size: 10px; }
+    .footer .brand { color: var(--ink); font-size: 12px; }
+    .footer .brand-mark { width: 30px; height: 30px; border-radius: 10px; font-size: 19px; }
+    .whatsapp-float { position: fixed; z-index: 5; right: 24px; bottom: 22px; width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%; color: var(--white); background: #20b86a; box-shadow: 0 8px 26px rgba(19,100,57,.28); font-size: 23px; transition: transform .2s; }
+    .whatsapp-float svg { width: 27px; height: 27px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
+    .whatsapp-float:hover { transform: translateY(-3px) scale(1.04); }
+
+    @media (max-width: 900px) {
+      .hero { min-height: 420px; padding: 47px 40px; }
+      .hero-art { min-height: 290px; }
+      .career-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .questions { gap: 34px; }
+    }
+    @media (max-width: 680px) {
+      .shell { width: min(100% - 32px, 520px); }
+      .topbar { height: 66px; }
+      .nav { gap: 0; }
+      .nav > a:not(.nav-contact) { display: none; }
+      .nav-contact { padding: 9px 13px; font-size: 11px; }
+      .brand { font-size: 13px; }
+      .brand-mark { width: 35px; height: 35px; }
+      .brand small { font-size: 8px; }
+      .hero { grid-template-columns: 1fr; gap: 0; margin-top: 8px; padding: 38px 26px 28px; border-radius: 23px; }
+      .hero-art { min-height: 250px; margin-top: 5px; }
+      .hero-proof { gap: 10px 16px; font-size: 9px; }
+      .orbit { width: 265px; height: 265px; }
+      .study-card { width: 245px; padding: 20px; }
+      .study-card strong { font-size: 24px; }
+      .floating-note { right: 0; bottom: 0; }
+      .intro { display: block; padding: 60px 0 23px; }
+      .intro-copy { margin-top: 13px; }
+      .catalog-tools { align-items: stretch; flex-direction: column-reverse; }
+      .search { width: 100%; }
+      .filters { gap: 7px; }
+      .filter { padding: 0 12px; }
+      .catalog-summary { align-items: flex-start; flex-direction: column; gap: 14px; }
+      .catalog-stats { width: 100%; justify-content: space-between; gap: 10px; }
+      .career-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .career-card { min-height: 220px; padding: 15px; }
+      .career-card h3 { font-size: 13px; }
+      .career-area { font-size: 8px; }
+      .orientation { padding: 59px 0; }
+      .orientation-head { display: block; }
+      .orientation-head > p { margin-top: 13px; }
+      .steps { grid-template-columns: 1fr; gap: 10px; }
+      .step-card { min-height: unset; padding: 20px; }
+      .step-symbol { margin: 14px 0 13px; }
+      .questions { grid-template-columns: 1fr; gap: 26px; padding: 43px 0 60px; }
+      .help-panel { grid-template-columns: 1fr; margin: 56px 0; padding: 27px 24px; }
+      .help-panel h2 { font-size: 27px; }
+      .help-actions { justify-content: flex-start; }
+      .footer { align-items: flex-start; flex-direction: column; }
+      .whatsapp-float { right: 15px; bottom: 15px; width: 49px; height: 49px; }
+    }
+    @media (max-width: 370px) {
+      .career-grid { grid-template-columns: 1fr; }
+      .career-card { min-height: 170px; }
+      .hero-actions .button { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell topbar">
+      <a class="brand" href="#" aria-label="Universidad Prisma, inicio">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>Universidad Prisma<small>Tu futuro comienza aquí</small></span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#">Inicio</a>
+        <a href="#carreras">Carreras</a>
+        <a href="#orientacion">Cómo elegir</a>
+        <a href="#preguntas">Preguntas frecuentes</a>
+        <a class="nav-contact" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Universidad%20Prisma." target="_blank" rel="noopener noreferrer">Contáctanos <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="shell hero" aria-labelledby="welcome-title">
+      <div class="hero-copy">
+        <span class="eyebrow">Universidad Prisma</span>
+        <h1 id="welcome-title">¡Bienvenido!<br>Tu futuro tiene <span>muchos caminos.</span></h1>
+        <p>Descubre una carrera que te inspire, desarrolla todo tu potencial y empieza a construir la historia que imaginas para ti.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#carreras">Explorar las carreras <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="https://wa.me/51957163295?text=Hola%2C%20quisiera%20recibir%20orientaci%C3%B3n%20sobre%20las%20carreras." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-proof" aria-label="Información del catálogo">
+          <span>20 opciones académicas</span>
+          <span>Mallas curriculares disponibles</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit"></div>
+        <div class="study-card">
+          <div class="study-icon">✳</div>
+          <p>Tu próximo capítulo</p>
+          <strong>Empieza con<br>una elección.</strong>
+          <div class="rule"></div>
+          <small>20 carreras para imaginar en grande</small>
+        </div>
+        <div class="floating-note"><b>20</b><span>carreras para<br>descubrir</span></div>
+      </div>
+    </section>
+
+    <section class="shell" id="carreras" aria-labelledby="careers-title">
+      <div class="intro">
+        <div>
+          <p class="section-label">Encuentra tu camino</p>
+          <h2 id="careers-title">Una carrera para cada gran idea.</h2>
+        </div>
+        <p class="intro-copy">Explora nuestras 20 carreras. Filtra por área o busca por nombre y, si alguna te interesa, escríbenos para conocer más.</p>
+      </div>
+
+      <div class="catalog-tools">
+        <div class="filters" role="group" aria-label="Filtrar carreras por área">
+          <button class="filter" type="button" data-filter="Todas" aria-pressed="true">Todas</button>
+          <button class="filter" type="button" data-filter="Negocios" aria-pressed="false">Negocios</button>
+          <button class="filter" type="button" data-filter="Ingeniería" aria-pressed="false">Ingeniería</button>
+          <button class="filter" type="button" data-filter="Salud" aria-pressed="false">Salud</button>
+          <button class="filter" type="button" data-filter="Sociales y creativas" aria-pressed="false">Sociales y creativas</button>
+        </div>
+        <label class="search">
+          <span aria-hidden="true">⌕</span>
+          <input id="career-search" type="search" placeholder="Buscar una carrera..." aria-label="Buscar una carrera">
+        </label>
+      </div>
+      <p class="result-count" id="result-count" aria-live="polite">Mostrando 20 carreras</p>
+      <div class="catalog-summary">
+        <div>
+          <strong>Revisa la malla curricular antes de elegir.</strong>
+          <p>En cada carrera puedes abrir su PDF con los cursos organizados por ciclo y sus prerrequisitos.</p>
+        </div>
+        <p class="catalog-note">Los créditos indicados en las mallas son referenciales. Consulta para confirmar la información académica vigente.</p>
+        <div class="catalog-stats" aria-label="Datos del catálogo académico">
+          <span class="catalog-stat"><b>20</b>carreras</span>
+          <span class="catalog-stat"><b>10</b>ciclos por malla</span>
+          <span class="catalog-stat"><b>1,084</b>asignaciones</span>
+        </div>
+      </div>
+
+      <div class="career-grid" id="career-grid">
+        <article class="career-card" data-area="Negocios" data-search="administración negocios gestión empresas">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">📊</span><span class="career-area">Negocios</span></div>
+          <h3>Administración</h3><p>Aprende a organizar equipos, recursos e ideas para impulsar proyectos.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20carrera%20de%20Administraci%C3%B3n." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Sociales y creativas" data-search="arquitectura diseño interiores espacios">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">📐</span><span class="career-area">Sociales y creativas</span></div>
+          <h3>Arquitectura y Diseño de Interiores</h3><p>Imagina y diseña espacios que unen creatividad, forma y función.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Arquitectura%20y%20Dise%C3%B1o%20de%20Interiores." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Sociales y creativas" data-search="comunicación medios contenidos">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🎙️</span><span class="career-area">Sociales y creativas</span></div>
+          <h3>Comunicación</h3><p>Explora cómo contar historias, compartir ideas y conectar personas.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Comunicaci%C3%B3n." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Negocios" data-search="contabilidad finanzas números">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🧾</span><span class="career-area">Negocios</span></div>
+          <h3>Contabilidad y Finanzas</h3><p>Conoce las herramientas para interpretar y gestionar recursos financieros.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Contabilidad%20y%20Finanzas." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Sociales y creativas" data-search="derecho leyes justicia">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">⚖️</span><span class="career-area">Sociales y creativas</span></div>
+          <h3>Derecho</h3><p>Estudia las normas, instituciones y principios que organizan la sociedad.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Derecho." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Negocios" data-search="economía mercados recursos">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">📈</span><span class="career-area">Negocios</span></div>
+          <h3>Economía</h3><p>Analiza cómo se toman decisiones y cómo se distribuyen los recursos.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Econom%C3%ADa." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Salud" data-search="enfermería salud cuidado pacientes">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🩺</span><span class="career-area">Salud</span></div>
+          <h3>Enfermería</h3><p>Prepárate para acompañar y contribuir al cuidado integral de las personas.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Enfermer%C3%ADa." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Negocios" data-search="gastronomía gestión restaurantes cocina alimentos">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🍽️</span><span class="career-area">Negocios</span></div>
+          <h3>Gastronomía y Gestión de Restaurantes</h3><p>Combina creatividad culinaria con organización y gestión de servicios.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Gastronom%C3%ADa%20y%20Gesti%C3%B3n%20de%20Restaurantes." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Ingeniería" data-search="ingeniería agroindustrial agricultura industria alimentos">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🌾</span><span class="career-area">Ingeniería</span></div>
+          <h3>Ingeniería Agroindustrial</h3><p>Explora soluciones para transformar y aprovechar productos agroindustriales.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Ingenier%C3%ADa%20Agroindustrial." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Ingeniería" data-search="ingeniería ambiental naturaleza sostenibilidad">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🌱</span><span class="career-area">Ingeniería</span></div>
+          <h3>Ingeniería Ambiental</h3><p>Busca respuestas a desafíos ambientales con conocimiento y creatividad.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Ingenier%C3%ADa%20Ambiental." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Ingeniería" data-search="ingeniería biomédica medicina tecnología">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🧬</span><span class="career-area">Ingeniería</span></div>
+          <h3>Ingeniería Biomédica</h3><p>Conecta ingeniería y tecnología con retos relacionados con la salud.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Ingenier%C3%ADa%20Biom%C3%A9dica." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Ingeniería" data-search="ingeniería civil construcción infraestructura">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🏗️</span><span class="career-area">Ingeniería</span></div>
+          <h3>Ingeniería Civil</h3><p>Participa en la planificación y desarrollo de obras e infraestructura.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Ingenier%C3%ADa%20Civil." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Ingeniería" data-search="ingeniería industrial procesos operaciones">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">⚙️</span><span class="career-area">Ingeniería</span></div>
+          <h3>Ingeniería Industrial</h3><p>Diseña formas de mejorar procesos, sistemas y operaciones.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Ingenier%C3%ADa%20Industrial." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Ingeniería" data-search="ingeniería mecatrónica robótica automatización">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🤖</span><span class="career-area">Ingeniería</span></div>
+          <h3>Ingeniería Mecatrónica</h3><p>Descubre la integración de mecánica, electrónica y sistemas de control.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Ingenier%C3%ADa%20Mecatr%C3%B3nica." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Ingeniería" data-search="ingeniería de minas minería recursos">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">⛏️</span><span class="career-area">Ingeniería</span></div>
+          <h3>Ingeniería de Minas</h3><p>Conoce los procesos y tecnologías vinculados con los recursos minerales.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Ingenier%C3%ADa%20de%20Minas." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Ingeniería" data-search="ingeniería de sistemas computacionales informática tecnología">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">💻</span><span class="career-area">Ingeniería</span></div>
+          <h3>Ingeniería de Sistemas Computacionales</h3><p>Explora sistemas, computación y soluciones para desafíos tecnológicos.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Ingenier%C3%ADa%20de%20Sistemas%20Computacionales." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Ingeniería" data-search="ingeniería de software programación desarrollo aplicaciones">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">⌘</span><span class="career-area">Ingeniería</span></div>
+          <h3>Ingeniería de Software</h3><p>Aprende a crear y mejorar programas, aplicaciones y productos digitales.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Ingenier%C3%ADa%20de%20Software." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Negocios" data-search="marketing internacional comercio mercados globales">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🌐</span><span class="career-area">Negocios</span></div>
+          <h3>Marketing Internacional</h3><p>Explora estrategias para conectar marcas, personas y mercados globales.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Marketing%20Internacional." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Salud" data-search="medicina humana salud médico">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🩻</span><span class="career-area">Salud</span></div>
+          <h3>Medicina Humana</h3><p>Estudia el cuerpo humano, la salud y el cuidado de las personas.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Medicina%20Humana." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="career-card" data-area="Salud" data-search="psicología mente comportamiento bienestar">
+          <div class="career-top"><span class="career-icon" aria-hidden="true">🧠</span><span class="career-area">Salud</span></div>
+          <h3>Psicología</h3><p>Comprende el comportamiento y los procesos de la mente humana.</p>
+          <a class="career-link" href="https://wa.me/51957163295?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Psicolog%C3%ADa." target="_blank" rel="noopener noreferrer">Consultar esta carrera <span aria-hidden="true">↗</span></a>
+        </article>
+        <p class="empty-state" id="empty-state" hidden>No encontramos carreras con esa búsqueda. Prueba con otro nombre o elige otra área.</p>
+      </div>
+    </section>
+
+    <section class="shell orientation" id="orientacion" aria-labelledby="orientation-title">
+      <div class="orientation-head">
+        <div class="section-heading">
+          <p class="section-label">Tu decisión, paso a paso</p>
+          <h2 id="orientation-title">Empieza por lo que te interesa.</h2>
+        </div>
+        <p>Conoce las opciones, revisa los cursos de cada plan y conversa con nosotros si quieres resolver alguna duda.</p>
+      </div>
+      <div class="steps">
+        <article class="step-card">
+          <span class="step-number">01 / Explora</span>
+          <div class="step-symbol" aria-hidden="true">⌕</div>
+          <h3>Encuentra un área que te motive</h3>
+          <p>Usa el buscador y los filtros para descubrir carreras de negocios, ingeniería, salud y áreas creativas.</p>
+          <a href="#carreras">Ver las 20 carreras <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02 / Infórmate</span>
+          <div class="step-symbol" aria-hidden="true">▤</div>
+          <h3>Revisa los cursos por ciclo</h3>
+          <p>Abre el PDF de la carrera para ver su malla curricular, los cursos de cada ciclo y los prerrequisitos.</p>
+          <a href="#carreras">Explorar las mallas <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03 / Conversa</span>
+          <div class="step-symbol" aria-hidden="true">↗</div>
+          <h3>Haznos tus consultas</h3>
+          <p>Cuéntanos qué carrera te interesa y solicita más información por WhatsApp o llamando al 957 163 295.</p>
+          <a href="https://wa.me/51957163295?text=Hola%2C%20estoy%20revisando%20las%20carreras%20y%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell questions" id="preguntas" aria-labelledby="questions-title">
+      <div class="questions-intro">
+        <p class="section-label">Información útil</p>
+        <h2 id="questions-title">Preguntas frecuentes</h2>
+        <p>¿Tienes otra consulta? Estamos disponibles en el <a href="tel:+51957163295">957 163 295</a>.</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>¿Dónde puedo ver los cursos de cada carrera?</summary>
+          <p>En el catálogo, selecciona “Ver cursos por ciclo” en la carrera que te interesa. Se abrirá su PDF de malla curricular.</p>
+        </details>
+        <details>
+          <summary>¿Cómo puedo pedir más información sobre una carrera?</summary>
+          <p>Utiliza el botón de WhatsApp de la carrera para enviar una consulta con su nombre o llámanos al <a href="tel:+51957163295">957 163 295</a>.</p>
+        </details>
+        <details>
+          <summary>¿Las mallas muestran los cursos por ciclo y sus prerrequisitos?</summary>
+          <p>Sí. Cada PDF presenta los cursos organizados por ciclo y los prerrequisitos indicados en el catálogo académico. Puedes escribirnos para consultar la información vigente.</p>
+        </details>
+        <details>
+          <summary>¿Puedo buscar una carrera sin usar los filtros?</summary>
+          <p>Sí. Escribe su nombre en el buscador. También puedes combinar la búsqueda con un área para acotar los resultados.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="shell help-panel" aria-labelledby="help-title">
+      <div>
+        <p class="section-label">Estamos para ayudarte</p>
+        <h2 id="help-title">¿Tienes alguna consulta?</h2>
+        <p>Con gusto te brindamos más información. Escríbenos por WhatsApp o llámanos al <strong>957 163 295</strong>.</p>
+      </div>
+      <div class="help-actions">
+        <a class="button button-dark" href="https://wa.me/51957163295?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Universidad%20Prisma%20y%20sus%20carreras." target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="button button-outline" href="tel:+51957163295">Llamar: 957 163 295</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <a class="brand" href="#" aria-label="Universidad Prisma, inicio">
+      <span class="brand-mark" aria-hidden="true">P</span><span>Universidad Prisma</span>
+    </a>
+    <span>Conoce tus opciones. Imagina lo que sigue.</span>
+    <a href="tel:+51957163295">Consultas: 957 163 295</a>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/51957163295?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20las%20carreras%20de%20Universidad%20Prisma." target="_blank" rel="noopener noreferrer" aria-label="Solicitar más información por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.1 11.7a8.1 8.1 0 0 1-12 7.1L3 20l1.3-4.9a8.1 8.1 0 1 1 15.8-3.4Z"/><path d="M8.4 7.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .6.5.9 1.3 1.6 2.2 2.1.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.2-.7 1.6-.5.4-1.1.6-1.8.4-.7-.2-1.7-.5-2.9-1.6-1.1-.9-1.9-2-2.2-2.6-.5-.9-.1-1.8.2-2.2l.5-.6Z"/></svg>
+  </a>
+
+  <script>
+    const cards = [...document.querySelectorAll(".career-card")];
+    const filters = [...document.querySelectorAll(".filter")];
+    const search = document.querySelector("#career-search");
+    const count = document.querySelector("#result-count");
+    const emptyState = document.querySelector("#empty-state");
+    let activeFilter = "Todas";
+    const catalogs = new Map([
+      ["Administración", "Catalogo_Administraci_n.pdf"],
+      ["Arquitectura y Diseño de Interiores", "Catalogo_Arquitectura_y_Dise_o_de_Interiores.pdf"],
+      ["Comunicación", "Catalogo_Comunicaci_n.pdf"],
+      ["Contabilidad y Finanzas", "Catalogo_Contabilidad_y_Finanzas.pdf"],
+      ["Derecho", "Catalogo_Derecho.pdf"],
+      ["Economía", "Catalogo_Econom_a.pdf"],
+      ["Enfermería", "Catalogo_Enfermer_a.pdf"],
+      ["Gastronomía y Gestión de Restaurantes", "Catalogo_Gastronom_a_y_Gesti_n_de_Restaurantes.pdf"],
+      ["Ingeniería Agroindustrial", "Catalogo_Ingenier_a_Agroindustrial.pdf"],
+      ["Ingeniería Ambiental", "Catalogo_Ingenier_a_Ambiental.pdf"],
+      ["Ingeniería Biomédica", "Catalogo_Ingenier_a_Biom_dica.pdf"],
+      ["Ingeniería Civil", "Catalogo_Ingenier_a_Civil.pdf"],
+      ["Ingeniería Industrial", "Catalogo_Ingenier_a_Industrial.pdf"],
+      ["Ingeniería Mecatrónica", "Catalogo_Ingenier_a_Mecatr_nica.pdf"],
+      ["Ingeniería de Minas", "Catalogo_Ingenier_a_de_Minas.pdf"],
+      ["Ingeniería de Sistemas Computacionales", "Catalogo_Ingenier_a_de_Sistemas_Computacionales.pdf"],
+      ["Ingeniería de Software", "Catalogo_Ingenier_a_de_Software.pdf"],
+      ["Marketing Internacional", "Catalogo_Marketing_Internacional.pdf"],
+      ["Medicina Humana", "Catalogo_Medicina_Humana.pdf"],
+      ["Psicología", "Catalogo_Psicolog_a.pdf"]
+    ]);
+
+    for (const card of cards) {
+      const career = card.querySelector("h3").textContent;
+      const catalogFile = catalogs.get(career);
+      if (!catalogFile) {
+        throw new Error(`No se encontró el PDF de catálogo para ${career}.`);
+      }
+
+      const actions = document.createElement("div");
+      actions.className = "career-actions";
+      const catalogLink = document.createElement("a");
+      catalogLink.className = "career-link";
+      catalogLink.href = `../data/catalogos/${catalogFile}`;
+      catalogLink.target = "_blank";
+      catalogLink.rel = "noopener noreferrer";
+      catalogLink.setAttribute("aria-label", `Ver cursos por ciclo de ${career} en PDF`);
+      catalogLink.append("Ver cursos por ciclo ");
+      const arrow = document.createElement("span");
+      arrow.setAttribute("aria-hidden", "true");
+      arrow.textContent = "↗";
+      catalogLink.append(arrow);
+
+      const whatsappLink = card.querySelector(".career-link");
+      whatsappLink.classList.add("career-link-secondary");
+      actions.append(catalogLink, whatsappLink);
+      card.append(actions);
+    }
+
+    function updateCareers() {
+      const normalize = value => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es");
+      const query = normalize(search.value.trim());
+      let visible = 0;
+
+      for (const card of cards) {
+        const matchesArea = activeFilter === "Todas" || card.dataset.area === activeFilter;
+        const matchesQuery = normalize(card.dataset.search).includes(query)
+          || normalize(card.querySelector("h3").textContent).includes(query);
+        const isVisible = matchesArea && matchesQuery;
+        card.hidden = !isVisible;
+        if (isVisible) visible += 1;
+      }
+
+      count.textContent = `Mostrando ${visible} ${visible === 1 ? "carrera" : "carreras"}`;
+      emptyState.hidden = visible !== 0;
+    }
+
+    for (const button of filters) {
+      button.addEventListener("click", () => {
+        activeFilter = button.dataset.filter;
+        for (const filter of filters) {
+          filter.setAttribute("aria-pressed", String(filter === button));
+        }
+        updateCareers();
+      });
+    }
+
+    search.addEventListener("input", updateCareers);
+  </script>
+</body>
+</html>
